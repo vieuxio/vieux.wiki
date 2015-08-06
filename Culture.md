@@ -1,0 +1,7 @@
+*Culture* is a role that determines your user interface. It defines what your users see on the page. *Culture* includes a lot of predefined behaviors, like what happens when a user clicks on a button. *Culture*s are extremely dummy, in that they have no memory, or state, of their own. They know how to draw a user interface and how to handle user input; which they delegate to the *Representative*s.
+
+*Culture*s can contain other *Culture*s, in which case the children would be called sub*Culture*s. A list of clickable items in an application would be an instance of a *Culture* *List*, and individual items would each be instances of another *Culture* *ListItem*. Here, *List* has a number of *ListItem*s as its *subculture*s. Obviously, both *Culture*s have different behaviors and responsibilities. You see where we are getting at.
+
+Every *Culture* has a *Representative* of its own. Some *Culture*s are broad and generic, while others present *Stereotype*s to the end user. In the above example, *Culture*s *List* and *ListItem* are responsible for presenting respective *Stereotype*s to the user.
+
+*Culture*s may welcome other, arbitrary *Culture*s as immigrant sub*Culture*s. These are commonly used as placeholders, as in modal presentations, whose content may vary greatly and therefore separated from a modal implementation.
