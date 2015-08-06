@@ -1,5 +1,3 @@
-# Vieux Wiki
-
 These pages offer more insight into how you can incorporate Vieux to your development style.
 
 ## Common Pages
