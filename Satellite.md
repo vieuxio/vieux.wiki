@@ -1,0 +1,1 @@
+A *Satellite* is a stateless role, whose purpose is to abstract away a certain persistence technology. *Satellite*s persist serialized data. Most applications work with a single technology, so *Satellite*s are mostly redundant.
