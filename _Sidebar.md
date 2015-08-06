@@ -3,6 +3,7 @@
 1. **Common Pages**
   1. [Glossary](https://github.com/vieuxjs/vieux/wiki/Glossary)
   1. [FAQ](https://github.com/vieuxjs/vieux/wiki/FAQ)
+  1. [Concepts & inspiration](https://github.com/vieuxjs/vieux/wiki/Concepts-&-inspiration)
   1. Contributors
   1. Naming conventions
   1. Goals
