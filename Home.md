@@ -8,15 +8,18 @@ These pages offer more insight into how you can incorporate Vieux to your develo
 
 ## Roles
 ### Core
-1. Culture
-1. Representative
-1. Stereotype
-1. Regime
+1. [Culture](https://github.com/vieuxjs/vieux/wiki/Culture)
+1. [Representative](https://github.com/vieuxjs/vieux/wiki/Representative)
+1. [Stereotype](https://github.com/vieuxjs/vieux/wiki/Stereotype)
+1. [Regime](https://github.com/vieuxjs/vieux/wiki/Regime)
 
 ### Optional
-1. Undertaker
-1. Satellite
-1. Diplomat
+1. [Undertaker](https://github.com/vieuxjs/vieux/wiki/Undetaker)
+1. [Satellite](https://github.com/vieuxjs/vieux/wiki/Satellite)
+1. [Diplomat](https://github.com/vieuxjs/vieux/wiki/Diplomat)
+
+### Contextual
+1. [Union](https://github.com/vieuxjs/vieux/wiki/Union)
 
 ## Implementations
 1. [Google Closure](https://github.com/vieuxjs/example-chat-closure)
