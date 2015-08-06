@@ -3,6 +3,7 @@
 These pages offer more insight into how you can incorporate Vieux to your development style.
 
 ## Common Pages
+1. [Glossary](https://github.com/vieuxjs/vieux/wiki/Glossary)
 1. [FAQ](https://github.com/vieuxjs/vieux/wiki/FAQ)
 1. Contributors
 1. Naming conventions
@@ -23,7 +24,10 @@ These pages offer more insight into how you can incorporate Vieux to your develo
 ### Contextual
 1. [Union](https://github.com/vieuxjs/vieux/wiki/Union)
 
-## Implementations
+## Example applications
+
+These applications use Vieux to build a contrived chat example in different JavaScript frameworks. The code bases might differ slightly to accommodate changes for respective frameworks, but in general, they implement the same application.
+
 1. [Google Closure](https://github.com/vieuxjs/example-chat-closure)
 1. [React](https://github.com/vieuxjs/example-chat-closure)
 1. [AngularJS](https://github.com/vieuxjs/example-chat-angularjs)
