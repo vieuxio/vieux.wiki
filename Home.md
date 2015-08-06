@@ -5,6 +5,8 @@ These pages offer more insight into how you can incorporate Vieux to your develo
 ## Common Pages
 1. [FAQ](https://github.com/vieuxjs/vieux/wiki/FAQ)
 1. Contributors
+1. Naming conventions
+1. Goals
 
 ## Roles
 ### Core
