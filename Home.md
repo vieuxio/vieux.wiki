@@ -10,6 +10,8 @@ These pages offer more insight into how you can incorporate Vieux to your develo
 1. Goals
 
 ## Roles
+Read more about the roles that come with Vieux by default, and learn how they interact to build a large scale application.
+
 ### Core
 1. [Culture](https://github.com/vieuxjs/vieux/wiki/Culture)
 1. [Representative](https://github.com/vieuxjs/vieux/wiki/Representative)
