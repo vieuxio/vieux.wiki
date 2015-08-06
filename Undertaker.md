@@ -1,5 +1,3 @@
-A *Regime* is a stateful institution that deals with all the aspects of a specific purpose in an application. They breed, keep state of, and operate on *Stereotype*s. For complex task that would span different responsibilities, a *Regime* should negotiate with other *Regime*s, preferably over *Diplomat*s. Although they are responsible for keeping application state of a specific purpose, *Regime*s don’t necessarily involve in persisting that state. For persistence, *Regime*s should delegate to *Undertaker*s.
+An *Undertaker* is responsible for persistence, serialization and deserialization of *Stereotype* instances. *Undertaker*s are completely stateless, and only deal with information passed onto them by *Regime*s. Normally, an *Undertaker* would use one specific technology for persistence, such as AJAX, WebSockets, or LocalStorage.
 
-It’s worth mentioning that in very complex applications the developer may choose to implement two layers of *Regime*s on top of each other.
-
-UI Applications often need to keep a global state for application life cycle management. We recommend using a Global*Regime* for this purpose.
+In some rare circumstances, the same data (or a variation of it) might need to be persisted to two different technologies. In this case, the developer may choose to delegate technology-specific persistence responsibilities to individual *Satellite*s.
