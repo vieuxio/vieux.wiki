@@ -1,6 +1,6 @@
 **Bureaucracy:** Architecture, architectural solutions
 
-**Culture:** Simply View, but framework independent. Most frameworks (AngularJS, React) are Cultures by themselves.
+**Culture:** Simply View, but framework independent. Most frameworks (AngularJS, React) are `Culture`s by themselves.
 
 **Diplomat:** Singleton event emitters.
 
@@ -10,8 +10,8 @@
 
 **Satellite:** Technology-specific solution for data persistance layer. Stateless.
 
-**Stereotype:** Simply an `Entity``.
+**Stereotype:** Simply an `Entity`.
 
-**Undertaker:** Does book keeping about Stereotypes. Used by Regimes. Stateless singleton.
+**Undertaker:** Does book keeping about Stereotypes. Used by `Regime`s. Stateless singleton.
 
 **Union:** Package.
