@@ -6,16 +6,16 @@
   1. Naming conventions
   1. Goals
 1. **Roles**
-  1. Core
+  1. **Core**
     1. [Culture](https://github.com/vieuxjs/vieux/wiki/Culture)
     1. [Representative](https://github.com/vieuxjs/vieux/wiki/Representative)
     1. [Stereotype](https://github.com/vieuxjs/vieux/wiki/Stereotype)
     1. [Regime](https://github.com/vieuxjs/vieux/wiki/Regime)
-  1. Optional
+  1. **Optional**
     1. [Undertaker](https://github.com/vieuxjs/vieux/wiki/Undetaker)
     1. [Satellite](https://github.com/vieuxjs/vieux/wiki/Satellite)
     1. [Diplomat](https://github.com/vieuxjs/vieux/wiki/Diplomat)
-  1. Contextual
+  1. **Contextual**
     1. [Union](https://github.com/vieuxjs/vieux/wiki/Union)
 1. **Example applications**
   1. [Google Closure](https://github.com/vieuxjs/example-chat-closure)
