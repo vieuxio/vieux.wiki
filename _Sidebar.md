@@ -1,4 +1,5 @@
 # Menu
+1. [**Home**](https://github.com/vieuxjs/vieux/wiki/Home)
 1. **Common Pages**
   1. [Glossary](https://github.com/vieuxjs/vieux/wiki/Glossary)
   1. [FAQ](https://github.com/vieuxjs/vieux/wiki/FAQ)
