@@ -1,0 +1,3 @@
+A *Diplomat*’s principal concern is to foster peaceful relations between *Regime*s. *Diplomat*s are quasi-autonomous in nature, in that they deal with *Regime*s, but are not owned by, or disposed by *Regime*s. They live as singletons, and are tasked with carrying out events to listeners. A *Regime* can choose to publish an event over a *Diplomat*, and other *Regime*s who are interested can receive the event and operate as a result.
+
+In other circumstances that deal with UI state, reaching out to *Regime*s are unfavorable. When this is the case, *Representative*-level *Diplomat*s can also be used.
