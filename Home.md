@@ -30,5 +30,5 @@ Read more about the roles that come with Vieux by default, and learn how they in
 These applications use Vieux to build a contrived chat example in different JavaScript frameworks. The code bases might differ slightly to accommodate changes for respective frameworks, but in general, they implement the same application.
 
 1. [Google Closure](https://github.com/vieuxjs/example-chat-closure)
-1. [React](https://github.com/vieuxjs/example-chat-closure)
+1. [React](https://github.com/vieuxjs/example-chat-react)
 1. [AngularJS](https://github.com/vieuxjs/example-chat-angularjs)
