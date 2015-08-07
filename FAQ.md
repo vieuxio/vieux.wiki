@@ -31,3 +31,5 @@ We offer you very distinct, single responsible roles which are easy to reason ab
 Are they? Can you tell what a `Diplomat` does in real life off the top of your head? Can you tell how certain `Cultures` express certain behavior? Can you tell how they breed subcultures, which are somewhat related to the parent `Culture` but express some contrasting behavior? What does a `Representative` do in a parliament? Can you tell that `Cultures` create—and choose—their own `Representatives` to negotiate with the `Regime`? Can you tell what a `Union` does? Can you tell the purpose of `European Union`, or the `Soviet Union`?
 
 We bet you can. The names aren't confusing at all, they are concise and relate to everyday things in your life.
+
+Now think about the names in other solutions. What is a `Model`, exactly? What does a `Controller` do? What information should a `ViewModel` hold? What is a `Service`? No, no one in the tech community can agree about the definitions and roles of these names. Oh, heck, what is a `Store`?
