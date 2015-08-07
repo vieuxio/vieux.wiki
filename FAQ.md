@@ -1,3 +1,8 @@
+## Table of Contents
+1. [How does Vieux compare to X framework?](#1-how-does-vieux-compare-to-x-framework)
+2. [How does Vieux compare to Flux?](#2-how-does-vieux-compare-to-flux)
+3. [How can I implement Vieux in Y?](#3-how-can-i-implement-vieux-in-y)
+
 ### 1. How does Vieux compare to X framework?
 Vieux is not a framework. It's just a set of _idea(l)s_ that you can implement in any framework. We actually provide examples in some.
 
