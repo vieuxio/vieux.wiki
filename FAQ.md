@@ -13,8 +13,10 @@ Since Vieux is just a set of ideas, it doesn't come with an example implementati
 ### 2. How does Vieux compare to MVC, MVVM, MV*... erm... Flux?
 Vieux takes inspiration from the life itself. It's easy to understand and easy to reason about. With contextual naming conventions and half-duplex information flow, you don't have any confusion about what goes where.
 
+If you inspect it closely, you will see that Vieux reflects some of the roles in these approaches. With a striking difference, though; the story of Vieux makes sense. Although they share the same name, `View` in `MVC` is different than the `View` in `MVVM`. In contrast, everything is clear-cut in Vieux. Vieux is a distilled, humanitarian version of our combined experiences with these approaches. It's not yet-another-flavor-of-MVC. It's a different story that makes sense even if you tell to your kids, which then they would instantly understand and be able to reason about.
+
 ### 3. How can I implement Vieux in Y?
-If Y is not something like jQuery, it would be pretty straightforward. `EventEmitters` and `Singletons` are the only constructs you need. Refer to our examples to see how its implemented in various frameworks.
+If Y is not something like jQuery, it would be pretty straightforward. `EventEmitters` and `Singletons` are the only off-the-shelf constructs you need. Refer to our examples to see how its implemented in various frameworks.
 
 ### 4. Why are there so many roles?
 In fact, Vieux has only 4 core roles, and hacker-minded people could do well with only 3 (leaving `Stereotype` out). Let's put it this way. Developers don't like systems with a lot of different constructs and concepts (they often bash AngularJS for this). But the real problem is not the number of constructs but the clarity and the crispness of them.
