@@ -21,5 +21,5 @@
     1. [Union](https://github.com/vieuxjs/vieux/wiki/Union)
 1. **Example applications**
   1. [Google Closure](https://github.com/vieuxjs/example-chat-closure)
-  1. [React](https://github.com/vieuxjs/example-chat-closure)
+  1. [React](https://github.com/vieuxjs/example-chat-react)
   1. [AngularJS](https://github.com/vieuxjs/example-chat-angularjs)
