@@ -1,6 +1,6 @@
 ## Table of Contents
 1. [How does Vieux compare to X framework?](#1-how-does-vieux-compare-to-x-framework)
-2. [How does Vieux compare to Flux?](#2-how-does-vieux-compare-to-flux)
+2. [How does Vieux compare to MVC, MVVM, MV*... erm... Flux?](#2-how-does-vieux-compare-to-mvc-mvvm-mv-erm-flux)
 3. [How can I implement Vieux in Y?](#3-how-can-i-implement-vieux-in-y)
 4. [Why are there so many roles?](#4-why-are-there-so-many-roles)
 5. [Aren't the names confusing, though?](#5-arent-the-names-confusing-though)
@@ -10,7 +10,7 @@ Vieux is not a framework. It's just a set of _idea(l)s_ that you can implement i
 
 Since Vieux is just a set of ideas, it doesn't come with an example implementation. But it's trivial to use, especially when you check out our examples.
 
-### 2. How does Vieux compare to Flux?
+### 2. How does Vieux compare to MVC, MVVM, MV*... erm... Flux?
 Vieux takes inspiration from the life itself. It's easy to understand and easy to reason about. With contextual naming conventions and half-duplex information flow, you don't have any confusion about what goes where.
 
 ### 3. How can I implement Vieux in Y?
