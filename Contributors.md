@@ -1,0 +1,5 @@
+Vieux is a very young and ambitious ideal. Where other so-called frameworks and architectures claim to bring you solitude, they only bring **anarchy** and **chaos**. With fine-tuned, perfected **bureaucracy** at the center, Vieux will finally bring order to your application, and your life developing your application.
+
+We are a team of enthusiasts who wish to improve the user experience of developers'. In order to do that, we need more examples, more detailed documentation on implementation ideas, sample implementations and more voice in the community to improve the current bureaucracy.
+
+If you feel like you can contribute to the core ideas of Vieux, write and talk about it, implement it in your favorite framework (Ember, Knockout, etc.), feel free to join our [Slack community](http://slack.vieuxjs.org) and lend a hand.
