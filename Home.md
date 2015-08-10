@@ -18,7 +18,7 @@ Read more about the roles that come with Vieux by default, and learn how they in
 1. [Regime](https://github.com/vieuxio/vieux/wiki/Regime)
 
 ### Optional
-1. [Undertaker](https://github.com/vieuxio/vieux/wiki/Undetaker)
+1. [Undertaker](https://github.com/vieuxio/vieux/wiki/Undertaker)
 1. [Satellite](https://github.com/vieuxio/vieux/wiki/Satellite)
 1. [Diplomat](https://github.com/vieuxio/vieux/wiki/Diplomat)
 
