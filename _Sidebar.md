@@ -14,7 +14,7 @@
     1. [Stereotype](https://github.com/vieuxio/vieux/wiki/Stereotype)
     1. [Regime](https://github.com/vieuxio/vieux/wiki/Regime)
   1. **Optional**
-    1. [Undertaker](https://github.com/vieuxio/vieux/wiki/Undetaker)
+    1. [Undertaker](https://github.com/vieuxio/vieux/wiki/Undertaker)
     1. [Satellite](https://github.com/vieuxio/vieux/wiki/Satellite)
     1. [Diplomat](https://github.com/vieuxio/vieux/wiki/Diplomat)
   1. **Contextual**
