@@ -32,3 +32,4 @@ These applications use Vieux to build a contrived chat example in different Java
 1. [Google Closure](https://github.com/vieuxio/example-chat-closure)
 1. [React](https://github.com/vieuxio/example-chat-react)
 1. [AngularJS](https://github.com/vieuxio/example-chat-angularjs)
+1. [VanillaJS](https://github.com/vieuxio/example-chat-vanilla)
