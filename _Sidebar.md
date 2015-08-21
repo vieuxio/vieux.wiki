@@ -24,3 +24,4 @@
   1. [React](https://github.com/vieuxio/example-chat-react)
   1. [AngularJS](https://github.com/vieuxio/example-chat-angularjs)
   1. [VanillaJS](https://github.com/vieuxio/example-chat-vanilla)
+  1. [ES6](https://github.com/vieuxio/example-chat-es6)
